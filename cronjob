@@ -1,0 +1,1 @@
+* * * * * /usr/local/bin/python /app/scripts/fetch_crypto.py >> /var/log/cron.log 2>> /var/log/crypto-error.log
